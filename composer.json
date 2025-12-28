@@ -1,0 +1,7 @@
+{
+    "name": "telegram-bot/earning-bot",
+    "description": "PHP Telegram Earning Bot",
+    "require": {
+        "php": ">=8.0"
+    }
+}

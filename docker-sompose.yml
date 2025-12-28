@@ -1,0 +1,9 @@
+services:
+  bot:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      - PORT=80
+    volumes:
+      - .:/var/www/html
